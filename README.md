@@ -1,4 +1,4 @@
-# trytoolscout-org
+# ToolScout
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,106 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-trytoolscout-org is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://trytoolscout.org/
+ToolScout is a platform that helps users find the right software by providing independent, fact‑based rankings and detailed guides. It aggregates data from vendor pages, applies transparent rules, and presents recommendations without vendor influence. Users can compare tools across categories such as CRM, project management, AI coding, and email marketing, with pricing information read directly from the vendors. The service emphasizes privacy, storing no request text, and offers a free tier for basic use.
+
+**Areas:** Software · Recommendations · Comparison · SaaS · Open-source
+
+## ToolScout on APIs.io
+
+Everything profiled for ToolScout is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trytoolscout-org/](https://apis.io/providers/trytoolscout-org/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [ToolScout Distribution API](https://apis.io/apis/trytoolscout-org/trytoolscout-org-distribution-api/) — The Distribution API from ToolScout — 3 operation(s) for distribution.
+- [ToolScout Embed API](https://apis.io/apis/trytoolscout-org/trytoolscout-org-embed-api/) — The Embed API from ToolScout — 5 operation(s) for embed.
+- [ToolScout Recommend API](https://apis.io/apis/trytoolscout-org/trytoolscout-org-recommend-api/) — The Recommend API from ToolScout — 1 operation(s) for recommend.
+- [ToolScout .well Known API](https://apis.io/apis/trytoolscout-org/trytoolscout-org-well-known-api/) — The .well Known API from ToolScout — 1 operation(s) for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ToolScout Agentic Access](https://apis.io/agentic-access/trytoolscout-org/trytoolscout-org-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ToolScout API Rules](https://apis.io/rules/trytoolscout-org/trytoolscout-org-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ToolScout Domain Security](https://apis.io/security/trytoolscout-org/trytoolscout-org-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trytoolscout.org/)
+- [Documentation](https://trytoolscout.org/guides)
+- [Getting started](https://trytoolscout.org/news/github-ai-scan-codeql-setup)
+- [Changelog](https://trytoolscout.org/whats-new)
+- [Terms of service](https://trytoolscout.org/terms)
+- [Privacy policy](https://trytoolscout.org/privacy)
+
+## API Evangelist rating
+
+**Kin Score 36.3** — thin · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.7 |
+| Contract quality | 37.7 |
+| Contract governance | 65.5 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 21.1 |
+
+**Agent readiness 37.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trytoolscout-org/](https://apis.io/providers/trytoolscout-org/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ToolScout: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trytoolscout-org/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
